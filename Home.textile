@@ -1,6 +1,8 @@
-h1. Hey there!
+h1. ReadMe
 
-We are Speedovation team and working on modern IDE.
+*Hey there!*
+
+We are *Speedovation* team and working on *Modern IDE*.
 
 Welcome to KineticWing home page.
 
