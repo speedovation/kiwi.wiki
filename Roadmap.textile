@@ -31,14 +31,8 @@ h2. Minor and Major known issues or Features
 *  Auto close of tags is must to have features
 *  Find after replacing set position to unknown location try to set in same line
 *  nbsp and others missing symbol in html
-*  comment line and move to front of line
 *  file browser opens file when can't focus opened files
-*  Popup enter # opens popup why? it should not
 *  Detect project type during drag and drop
-*  Hide popup if line changes or under word changes rem last word
-*  Home or End hide autocompletes and do action for key
-*  empty last autocomplete for new file (untitled file)
-*  FLAVOURS are not stable WHY WHY make them
 *  WHY save opens unknown location ..open project location or last file saved location
 *  Autocomplete path in url of css
 *  if you know file type and user miss it do append it
@@ -46,6 +40,12 @@ h2. Minor and Major known issues or Features
 h2. Fixed Items
 
 Recently Fixed Items
+*  comment line and move to front of line
+*  Popup enter # opens popup why? it should not
+*  Hide popup if line changes or under word changes rem last word
+*  Home or End hide autocompletes and do action for key
+*  empty last autocomplete for new file (untitled file)
+*  FLAVOURS are not stable WHY WHY make them
 *  Hide close icon on Tab and Explorer only visible when required i.e. on mouse rollover
 *  Sidewidgets now saves and restore windows and selected view.
 *  Backspace problem count multiple of 4 and start deleting from right side
