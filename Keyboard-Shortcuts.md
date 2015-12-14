@@ -6,11 +6,15 @@ Any comments and suggestions are truly appreciated.
 
 ## Linux Combination
 
-Component       | Command Name  | Label   | Shortcuts
---------------- | --------------------- | ----------- 
-Bookmark	| NextBookmarkCurrent	| Next	| F2	
-Bookmark	| PreviousBookmarkCurrent	Previous	Shift+F2	1
-Bookmark	| PreviouDocument	PreviousDocument		1
+Component       | Command Name              | Label              | Shortcuts
+--------------- | ------------------------- | ------------------ | ---------- 
+Bookmark	| NextBookmarkCurrent	    |   Next	         |    F2	
+Bookmark	| PreviousBookmarkCurrent   |	Previous         |    Shift+F2
+Bookmark	| PreviouDocument	    |   PreviousDocument | 
+
+
+
+
 Bookmark	| ToggleBookmark	ToggleBookmark	Ctrl+F2	1
 Find	        | CaseSensitive	CaseSensitive		1
 Find	        |Find	Find	Ctrl+Shift+F	1
