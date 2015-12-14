@@ -20,3 +20,4 @@ Welcome to KineticWing home page.
 
 "KiWi Node JS Plugins":https://github.com/speedovation/kiwi-node-plugins
 
+"Keyboard Shortcuts":https://github.com/speedovation/kiwi/wiki/Keyboard-Shortcuts
