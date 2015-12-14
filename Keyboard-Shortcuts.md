@@ -4,6 +4,8 @@ To be honest this is most confusing topic. There are no standard rules across al
 
 Any comments and suggestions are truly appreciated.
 
+#In Progress
+
 ## Linux Combination
 
 Component       | Command Name              | Label              | Shortcuts
