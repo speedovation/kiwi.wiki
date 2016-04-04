@@ -82,13 +82,16 @@ It will add action if we have single action inside actions else it will add menu
 **** parentMenu: menuNode is default and should be mention in file.
 **** shortcutKeys: Shortcut keys for this action
 **** type: Node if lang is Node
-**** functionName :  Its function path. Its similar to python import like. Example  "parser.interface.parseNodeProject" where parser is directory inside plugins and interface is Node file which contains parserNodeProject function. It under progress work.
-**** icons: Icon appear in menu
-**** --
-**** We can add more actions in similar way
-*** files: Normally we don't need to add anything here. We deprecate this.
-**** Node: It start with Node if plugins is in Node and contains just filename in json array format.
+**** click_event
+***** type: File type like Css File,Php File or file extension
+***** signal: 
+***** command: _example is_ @node application.js lint lint_css@
+***** available_methods: _example are_ @selected_text,file_path@ 
+***** after_success_methods 
+***** after_failure_methods 
+          
 
+**** icons: Icon appear in menu
 *** icons: It contains icons
 **** size: filename ( Full path of file relative to resources path)
 *** license: Opensource licenses like Apache, MIT, BSD etc
