@@ -1,0 +1,149 @@
+h2. Sample Format
+
+pre. {
+    "name": "syntaxChecker",
+    "title": "Validators",
+    "description": "Validator For Web Developers",
+    "version": "2.0.0",
+    "parentMenu": "menuValidators",
+    "menuName": "Linters",
+    "actions": [
+        {
+            "name": "lintJs",
+            "title": "Lint JavaScript",
+            "parentMenu": "menuValidators",
+            "shortcutKeys": "Ctrl+Shift+h",
+            "click_event": {
+                "type": "",
+                "signal": "",
+                "command": "node application.js lint lint_js",
+                "available_methods": "selected_text,file_path",
+                "after_success_methods": "",
+                "after_failure_methods": ""
+            },
+            "icons": {}
+        },
+        {
+            "name": "lintCSS",
+            "title": "Lint CSS",
+            "parentMenu": "menuValidators",
+            "shortcutKeys": "Ctrl+Shift+h",
+            "click_event": {
+                "type": "",
+                "signal": "",
+                "command": "node application.js lint lint_css",
+                "available_methods": "selected_text,file_path",
+                "after_success_methods": "",
+                "after_failure_methods": ""
+            },
+            "icons": {}
+        },
+        {
+            "name": "lintJson",
+            "title": "Lint JSON",
+            "parentMenu": "menuValidators",
+            "shortcutKeys": "Ctrl+Shift+h",
+            "click_event": {
+                "type": "",
+                "signal": "",
+                "command": "node application.js lint lint_json",
+                "available_methods": "selected_text,file_path",
+                "after_success_methods": "",
+                "after_failure_methods": ""
+            },
+            "icons": {}
+        }
+        ,
+        {
+            "name": "lintXml",
+            "title": "Lint XML",
+            "parentMenu": "menuValidators",
+            "shortcutKeys": "Ctrl+Shift+h",
+            "click_event": {
+                "type": "",
+                "signal": "",
+                "command": "node application.js lint lint_xml",
+                "available_methods": "selected_text,file_path",
+                "after_success_methods": "",
+                "after_failure_methods": ""
+            },
+            "icons": {}
+        }
+        
+    ],
+    "events": {
+        "register_event_type": [
+            {
+                "type": "Javascript File",
+                "signal": "on_text_changed",
+                "command": "node application.js lint lint_js",
+                "available_methods": "selected_text,file_path",
+                "after_success_methods": "",
+                "after_failure_methods": ""
+            },
+            {
+                "type": "Css File",
+                "signal": "on_text_changed",
+                "command": "node application.js lint lint_css",
+                "available_methods": "selected_text,file_path",
+                "after_success_methods": "",
+                "after_failure_methods": ""
+            
+            },
+            {
+                "type": "Json File",
+                "signal": "on_text_changed",
+                "command": "node application.js lint lint_json",
+                "available_methods": "selected_text,file_path",
+                "after_success_methods": "",
+                "after_failure_methods": ""
+            
+            },
+            {
+                "type": "Xml File",
+                "signal": "on_text_changed",
+                "command": "node application.js lint lint_xml",
+                "available_methods": "selected_text,file_path",
+                "after_success_methods": "",
+                "after_failure_methods": ""
+            }
+        ]
+    },
+    "files": {
+        "node": [
+            "index"
+        ]
+    },
+    "icons": {
+        "128": "jsonlint-logo.png"
+    },
+    "license": "Apache"
+}
+
+
+h2. Explaining above terms
+
+* name : Plugin name
+* title : Plugin title
+* description : Plugin description must be brief
+* version: Plugin version
+* parentMenu: Should be "menuNode" if plugin is in Node
+
+** menuName: Plugin menu name which comes flavours menu.
+It will add action if we have single action inside actions else it will add menu with all action under that menu.
+***  actions:
+**** name: functionname in Node file which be called on this action
+**** title: Internal title
+**** parentMenu: menuNode is default and should be mention in file.
+**** shortcutKeys: Shortcut keys for this action
+**** type: Node if lang is Node
+**** functionName :  Its function path. Its similar to python import like. Example  "parser.interface.parseNodeProject" where parser is directory inside plugins and interface is Node file which contains parserNodeProject function. It under progress work.
+**** icons: Icon appear in menu
+**** --
+**** We can add more actions in similar way
+*** files: Normally we don't need to add anything here. We deprecate this.
+**** Node: It start with Node if plugins is in Node and contains just filename in json array format.
+
+*** icons: It contains icons
+**** size: filename ( Full path of file relative to resources path)
+*** license: Opensource licenses like Apache, MIT, BSD etc
