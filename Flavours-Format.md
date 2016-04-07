@@ -1,6 +1,7 @@
-h2. Sample Format
+## Sample Format
 
-pre. {
+```json
+ {
     "name": "syntaxChecker",
     "title": "Validators",
     "description": "Validator For Web Developers",
@@ -64,9 +65,9 @@ pre. {
     },
     "license": "Apache License 2.0"
 }
+```
 
-
-h2. Explaining above terms
+## Explaining above terms
 
 * name : Plugin name
 * title : Plugin title
@@ -74,24 +75,23 @@ h2. Explaining above terms
 * version: Plugin version
 * parentMenu: Should be "menuNode" if plugin is in Node
 
-** menuName: Plugin menu name which comes flavours menu.
+ * menuName: Plugin menu name which comes flavours menu.
 It will add action if we have single action inside actions else it will add menu with all action under that menu.
-***  actions:
-**** name: functionname in Node file which be called on this action
-**** title: Internal title
-**** parentMenu: menuNode is default and should be mention in file.
-**** shortcutKeys: Shortcut keys for this action
-**** type: Node if lang is Node
-**** click_event
-***** type: File type like Css File,Php File or file extension
-***** signal: 
-***** command: _example is_ @node application.js lint lint_css@
-***** available_methods: _example are_ @selected_text,file_path@ 
-***** after_success_methods 
-***** after_failure_methods 
+  *  actions:
+   * name: functionname in Node file which be called on this action
+   * title: Internal title
+   * parentMenu: menuNode is default and should be mention in file.
+   * shortcutKeys: Shortcut keys for this action
+   * type: Node if lang is Node
+   * click_event
+    * type: File type like Css File,Php File or file extension
+    * signal: 
+    * command: _example is_ @node application.js lint lint_css@
+    * available_methods: _example are_ @selected_text,file_path@ 
+    * after_success_methods 
+    * after_failure_methods 
           
 
-**** icons: Icon appear in menu
-*** icons: It contains icons
-**** size: filename ( Full path of file relative to resources path)
-*** license: Opensource licenses like Apache, MIT, BSD etc
+* icons: It contains icons
+   * size: filename ( Full path of file relative to resources path)
+* license: Opensource licenses like Apache, MIT, BSD etc
