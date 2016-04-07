@@ -1,4 +1,4 @@
-# JSON RPC API
+## JSON RPC API
 
 [JSON](http://json.org/) is a lightweight data-interchange format. It can represent numbers, strings, ordered sequences of values, and collections of name/value pairs.
 
@@ -6,14 +6,14 @@
 
 
 
-## JSON-RPC Endpoint
+### JSON-RPC Endpoint
 
 Default JSON-RPC endpoints:
 ```
 C++: http://localhost:9040
 ```
 
-## JSON-RPC support
+### JSON-RPC support
 
 JSON-RPC 2.0 
 
