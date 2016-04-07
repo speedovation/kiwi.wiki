@@ -1,8 +1,8 @@
 h1. KineticWing IDE
 
-Last update :  24 DEC 2015
+Last update :  7 April 2016
 
-*Version ( 2.1.0 Alpha 1)*
+*Version ( 2.1.0 Alpha 2)*
 
 http://kineticwing.com and get your preview version now. 
 
