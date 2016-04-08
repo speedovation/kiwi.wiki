@@ -5,8 +5,7 @@
 
     "about" :
        {
-            "name": "syntaxChecker",
-            "title": "Validators",
+            "repo": "syntaxChecker",
             "description": "Validator For Web Developers",
             "version": "2.0.0",
         },
@@ -22,12 +21,11 @@
             "name": "lintJs",
             "keymap": "Ctrl+Shift+h",
             "trigger_event": {
-                "file_type": "",
-                "signal_name": "",
-                "command": "node application.js lint lint_js",
-                "available_methods": "selected_text,file_path",
-                "after_success_methods": "",
-                "after_failure_methods": ""
+                "fullcommand": "node application.js lint lint_js",
+                "command": "lint.lint_js",
+                "available_api_methods": "selected_text,file_path",
+                "after_success_run_commands": "commandname1, commandname2",
+                "after_failure_run_commands": "commandname5, commandname6"
             },
             "icons": { "normal_state" : ""  }
         }
@@ -36,7 +34,7 @@
     
     "submenu" :[
         {
-            "title": "Lint JavaScript",
+            "label": "Lint JavaScript",
             "parent_menu": "menuValidators",       
         }
     ],
@@ -47,10 +45,7 @@
             {
                 "type": "Javascript File",
                 "signal": "on_text_changed",
-                "command": "node application.js lint lint_js",
-                "available_methods": "selected_text,file_path",
-                "after_success_methods": "",
-                "after_failure_methods": ""
+                "commandname": "lintJs"                
             },
             {
                 "type": "Css File",
