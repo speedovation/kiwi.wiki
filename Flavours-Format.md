@@ -2,44 +2,46 @@
 
 ```json
  {
-    "name": "syntaxChecker",
-    "title": "Validators",
-    "description": "Validator For Web Developers",
-    "version": "2.0.0",
-    "parentMenu": "menuValidators",
-    "menuName": "Linters",
-    "actions": [
+
+    "about" :
+       {
+            "name": "syntaxChecker",
+            "title": "Validators",
+            "description": "Validator For Web Developers",
+            "version": "2.0.0",
+        },
+    
+    "menu" :
+        {
+            "parent_menu": "menuValidators",
+            "label": "Linters"
+        },
+        
+    "commands": [
         {
             "name": "lintJs",
-            "title": "Lint JavaScript",
-            "parentMenu": "menuValidators",
-            "shortcutKeys": "Ctrl+Shift+h",
-            "click_event": {
-                "type": "",
-                "signal": "",
+            "keymap": "Ctrl+Shift+h",
+            "trigger_event": {
+                "file_type": "",
+                "signal_name": "",
                 "command": "node application.js lint lint_js",
                 "available_methods": "selected_text,file_path",
                 "after_success_methods": "",
                 "after_failure_methods": ""
             },
-            "icons": {}
-        },
-        {
-            "name": "lintCSS",
-            "title": "Lint CSS",
-            "parentMenu": "menuValidators",
-            "shortcutKeys": "Ctrl+Shift+h",
-            "click_event": {
-                "type": "",
-                "signal": "",
-                "command": "node application.js lint lint_css",
-                "available_methods": "selected_text,file_path",
-                "after_success_methods": "",
-                "after_failure_methods": ""
-            },
-            "icons": {}
-        }    
+            "icons": { "normal_state" : ""  }
+        }
     ],
+    
+    
+    "submenu" :[
+        {
+            "title": "Lint JavaScript",
+            "parent_menu": "menuValidators",       
+        }
+    ],
+    
+    
     "events": {
         "register_event_type": [
             {
@@ -82,8 +84,17 @@ It will add action if we have single action inside actions else it will add menu
    * title: Internal title
    * parentMenu: menuNode is default and should be mention in file.
    * shortcutKeys: Shortcut keys for this action
-   * type: Node if lang is Node
-   * click_event
+   * type: 
+    * This is file type. 
+    * There are three options.
+    * Extension, Regex and Standard File types
+    * Extension examples .css, .js etc
+    * Regex examples *.php* so it will cover *.php ,*.php5 etc
+    * Standard File Type 
+     * Use camelcase name 
+     * Examples Css File, Php File
+     * TODO will add all supported file types 
+   * trigger_event
     * type: File type like Css File,Php File or file extension
     * signal: 
     * command: _example is_ @node application.js lint lint_css@
