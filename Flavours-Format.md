@@ -19,7 +19,10 @@
         "license": "Apache License 2.0"
     },
     
-    
+```
+
+## Menu format
+```json    
     "menu": {
         "parent_label": "Validators",
         "label": "Linters"
