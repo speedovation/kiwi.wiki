@@ -2,20 +2,46 @@
 
 ```json
  {
-
-    "about" :
-       {
-            "repo": "syntaxChecker",
-            "description": "Validator For Web Developers",
-            "version": "2.0.0",
+    "about": {
+        "repo": "syntaxChecker",
+        "description": "Validator For Web Developers",
+        "version": "2.0.0",
+        "authors": [
+            {
+                "name": "",
+                "email": "",
+                "url": ""
+            }
+        ],
+        "icons": {
+            "128": "jsonlint-logo.png"
         },
+        "license": "Apache License 2.0"
+    },
     
-    "menu" :
+    
+    "menu": {
+        "parent_label": "Validators",
+        "label": "Linters"
+    },
+    
+    
+    "submenu": [
         {
-            "parent_menu": "menuValidators",
-            "label": "Linters"
-        },
-        
+            "label": "Lint JavaScript",
+            "command_name": "lintJs"
+        }
+    ],
+    
+    
+    "contextmenu": [
+        {
+            "label": "Lint JavaScript",
+            "command_name": "lintJs"
+        }
+    ],
+    
+    
     "commands": [
         {
             "name": "lintJs",
@@ -27,15 +53,9 @@
                 "after_success_run_commands": "commandname1, commandname2",
                 "after_failure_run_commands": "commandname5, commandname6"
             },
-            "icons": { "normal_state" : ""  }
-        }
-    ],
-    
-    
-    "submenu" :[
-        {
-            "label": "Lint JavaScript",
-            "parent_menu": "menuValidators",       
+            "icons": {
+                "normal_state": ""
+            }
         }
     ],
     
@@ -43,25 +63,19 @@
     "events": {
         "register_event_type": [
             {
-                "type": "Javascript File",
-                "signal": "on_text_changed",
-                "commandname": "lintJs"                
+                "file_type": "Javascript File",
+                "event_name": "on_text_changed",
+                "command_name": "lintJs"
             },
             {
-                "type": "Css File",
-                "signal": "on_text_changed",
-                "command": "node application.js lint lint_css",
-                "available_methods": "selected_text,file_path",
-                "after_success_methods": "",
-                "after_failure_methods": ""            
+                "file_type": "Css File",
+                "event_name": "on_text_changed",
+                "command_name": "lintCss"
             }
         ]
-    },
-    "icons": {
-        "128": "jsonlint-logo.png"
-    },
-    "license": "Apache License 2.0"
+    }
 }
+
 ```
 
 ## Explaining above terms
