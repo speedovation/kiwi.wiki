@@ -1,4 +1,4 @@
-## Sample Format
+## Flavours Info
 
 ```json
  {
@@ -21,14 +21,17 @@
     
 ```
 
-## Menu format
+## Menu Format
 ```json    
     "menu": {
         "parent_label": "Validators",
         "label": "Linters"
     },
     
-    
+```
+
+## Submenu Format
+```json     
     "submenu": [
         {
             "label": "Lint JavaScript",
@@ -36,7 +39,11 @@
         }
     ],
     
-    
+```
+
+## Context Menu Format
+```json 
+
     "contextmenu": [
         {
             "label": "Lint JavaScript",
@@ -44,7 +51,10 @@
         }
     ],
     
-    
+```
+
+## Commands
+```json     
     "commands": [
         {
             "name": "lintJs",
@@ -62,7 +72,10 @@
         }
     ],
     
-    
+   ```
+
+## Events format
+```json  
     "events": {
         "register_event_type": [
             {
