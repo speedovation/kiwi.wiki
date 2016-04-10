@@ -58,6 +58,7 @@
     "commands": [
         {
             "name": "lintJs",
+            "file_type": "Javascript File",
             "keymap": "Ctrl+Shift+h",
             "trigger_event": {
                 "fullcommand": "node application.js lint lint_js",
@@ -79,12 +80,10 @@
     "events": {
         "register_event_type": [
             {
-                "file_type": "Javascript File",
                 "event_name": "on_text_changed",
                 "command_name": "lintJs"
             },
             {
-                "file_type": "Css File",
                 "event_name": "on_text_changed",
                 "command_name": "lintCss"
             }
