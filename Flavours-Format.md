@@ -23,22 +23,19 @@
 
 ## Menu Format
 ```json    
-    "menu": {
+{    
+   "menu": {
         "parent_label": "Validators",
         "label": "Linters"
     },
     
-```
-
-## Submenu Format
-```json     
     "submenu": [
         {
             "label": "Lint JavaScript",
             "command_name": "lintJs"
         }
-    ],
-    
+    ]
+} 
 ```
 
 ## Context Menu Format
