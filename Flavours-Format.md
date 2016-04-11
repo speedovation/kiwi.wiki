@@ -59,16 +59,16 @@
             "keymap": "Ctrl+Shift+h",
             "trigger_event": {
                 "fullcommand": "node application.js lint lint_js",
-                "command": "lint.lint_js",
-                "available_api_methods": "selected_text,file_path",
-                "after_success_run_commands": "commandname1, commandname2",
-                "after_failure_run_commands": "commandname5, commandname6"
+                "command": ["lint", "lint_js"],
+                "available_api_methods": [ "selected_text", "file_path" ],
+                "after_success_run_commands": [ "commandname1", "commandname2"],
+                "after_failure_run_commands": [ "commandname5", "commandname6"]
             },
             "icons": {
-                "normal_state": ""
-            }
+                "normal_state": "nor"
+            }           
         }
-    ],
+    ]
     
    ```
 
