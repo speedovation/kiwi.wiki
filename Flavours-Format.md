@@ -52,6 +52,7 @@
 
 ## Commands
 ```json     
+{
     "commands": [
         {
             "name": "lintJs",
@@ -69,7 +70,7 @@
             }           
         }
     ]
-    
+}    
    ```
 
 ## Events format
