@@ -31,7 +31,6 @@
     
     "submenu": [
         {
-            "label": "Lint JavaScript",
             "command_name": "lintJs"
         }
     ]
@@ -43,7 +42,6 @@
 
     "contextmenu": [
         {
-            "label": "Lint JavaScript",
             "command_name": "lintJs"
         }
     ],
@@ -56,6 +54,7 @@
     "commands": [
         {
             "name": "lintJs",
+            "label": "Lint JavaScript",
             "file_type": "Javascript File",
             "keymap": "Ctrl+Shift+h",
             "trigger_event": {
