@@ -74,19 +74,23 @@
 
 ## Events format
 ```json  
-    "events": {
-        "register_event_type": [
+{
+    "events": [
             {
                 "event_name": "on_text_changed",
-                "command_name": "lintJs"
+                "event_type" : "type",
+                "file_type": "Css File",
+                "command_name": "lintCss"
             },
             {
                 "event_name": "on_text_changed",
-                "command_name": "lintCss"
+                "event_type" : "type",
+                "file_type": "Php File",
+                "command_name": "lintPhp"
             }
         ]
-    }
 }
+
 
 ```
 
