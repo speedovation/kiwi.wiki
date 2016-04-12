@@ -94,6 +94,7 @@
 
 ```
 
+##Events
 
 ### Possible events (event names)
  * on_load
@@ -105,6 +106,12 @@
  * on_selection_changed
  * on_got_focus
  * on_lost_focus
+
+### Event type values
+ * type : Event will run for Standard File Type
+ * pattern : Any regex pattern would be matched like *.php* (*.php,*php5 and so on targets)
+ * path: Only one path would be match. Run for exactly single file.
+ * project : Event contains project related events like project_on_load etc  
 
 ## Explaining above terms
 
