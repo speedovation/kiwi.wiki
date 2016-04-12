@@ -94,6 +94,18 @@
 
 ```
 
+
+### Possible events (event names)
+ * on_load
+ * on_pre_close
+ * on_close
+ * on_pre_save
+ * on_post_save
+ * on_text_changed
+ * on_selection_changed
+ * on_got_focus
+ * on_lost_focus
+
 ## Explaining above terms
 
 * name : Plugin name
