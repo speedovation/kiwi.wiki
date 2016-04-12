@@ -55,7 +55,6 @@
         {
             "name": "lintJs",
             "label": "Lint JavaScript",
-            "file_type": "Javascript File",
             "keymap": "Ctrl+Shift+h",
             "trigger_event": {
                 "fullcommand": "node application.js lint lint_js",
