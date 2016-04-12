@@ -114,6 +114,27 @@
 
 ## Explaining above terms
 
+
+## GUI interactions
+
+```json
+{
+    "btnCommand" : {
+
+        "click" : "command_name",
+        "response" : "ui-element-name"
+    },
+   
+    "Responses" : {
+       "on_done" : {
+           "execute" : "command_name",
+           "response" : "save 
+       }
+   }
+
+}
+```
+
 * name : Plugin name
 * title : Plugin title
 * description : Plugin description must be brief
