@@ -114,10 +114,25 @@
 
 ## Explaining above terms
 
+##Under work don't follow below
 
 ## GUI interactions
 
 ```json
+
+{
+   "_comment": " command name and GUI elements ",
+    "gui": [
+         { 
+            "element_name": "btnConnect",
+            "command_name" : "btnConnect_click",
+            "event" : "click" 
+        }
+    ]
+}
+
+
+
 {
     "btnCommand" : {
 
