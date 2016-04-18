@@ -1,1 +1,1 @@
-&copyright; Speedovation 2007-2016
+&copy; Speedovation 2007-2016
